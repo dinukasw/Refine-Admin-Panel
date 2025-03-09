@@ -15,7 +15,6 @@ dist-ssr
 
 # Editor directories and files
 
-.vscode/_
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -26,5 +25,4 @@ _.sln
 \*.sw?
 
 # Ignore .env files
-.env
-.env.*
+config.bat
