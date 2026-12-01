@@ -40,9 +40,9 @@
     "vite": "^4.3.1"
   },
   "scripts": {
-    "dev": "node init && refine dev",
-    "build": "node init && tsc && refine build",
-    "start": "node init && refine start",
+    "dev": "refine dev",
+    "build": "tsc && refine build",
+    "start": "refine start",
     "refine": "refine"
   },
   "browserslist": {
